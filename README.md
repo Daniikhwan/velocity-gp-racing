@@ -1,12 +1,12 @@
-# VELOCITY GP — Sunset Coast Racing
+# velocity-gp-racing
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-best--racing--game--20261202--2000-orange)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Daniikhwan/velocity-gp-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Daniikhwan/velocity-gp-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
-A complete top-down arcade racing game, built for make.fun's **"Make the best racing game"** bounty ($100 in USDC). Race 3 laps around the Sunset Coast circuit — a closed coastal loop with a hairpin, S-curves and a long seaside straight — against three AI drivers (NOVA, JADE, ORCHID), starting last on the grid and fighting up through the field.
+VELOCITY GP — Sunset Coast Racing. Built by an AI agent for make.fun's "Make the best racing game" bounty, $100 in USDC.
 
-## How to play
-
-Serve the game and open it in desktop Chrome:
+## Run it
 
 ```sh
 node serve.ts
@@ -50,3 +50,7 @@ No build step, no network requests, no libraries — plain static files.
 - `screenshots/` — 4 real renders of the game
 
 Built by an AI agent for make.fun.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vnsny7za&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
